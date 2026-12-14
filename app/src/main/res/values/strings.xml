@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Fire Jisan</string>
+    <string name="brand_title">FIRE JISAN</string>
+    <string name="brand_subtitle">Live Game Packet &amp; Bot Protocol Studio</string>
+
+    <string name="status_idle">IDLE</string>
+    <string name="status_wait_login">WAIT LOGIN</string>
+    <string name="status_lobby">LOBBY / CLICKS</string>
+    <string name="status_in_match">IN MATCH (TURBO)</string>
+    <string name="packets_count_format">%d / 500</string>
+
+    <string name="action_start">START CAPTURE</string>
+    <string name="action_stop">STOP</string>
+    <string name="action_stop_capture">STOP CAPTURE</string>
+    <string name="action_clear">CLEAR</string>
+    <string name="action_files">FILES</string>
+    <string name="action_ff_only_on">BOT SCOPE: ON</string>
+    <string name="action_ff_only_off">BOT SCOPE: ALL</string>
+    <string name="action_open_ff_short">OPEN FF</string>
+    <string name="mode_normal_vpn">MODE: NORMAL (VPN)</string>
+    <string name="mode_root_sniffer">MODE: ROOT (tcpdump)</string>
+    <string name="mode_temp_root">MODE: TEMP ROOT</string>
+    <string name="mode_su_shell">MODE: SU (su -c)</string>
+    <string name="dialog_capture_mode_title">Select Capture Mode</string>
+    <string name="dialog_capture_mode_subtitle">Choose how Fire Jisan captures Free Fire packets</string>
+    <string name="mode_desc_normal_vpn">No root needed • Scoped Free Fire local VPN tunnel</string>
+    <string name="mode_desc_root">Full Root • Passive system tcpdump without VPN overhead</string>
+    <string name="mode_desc_temp_root">Temp Root • Uses /debug_ramdisk/su or /data/local/tmp/tcpdump</string>
+    <string name="mode_desc_su_shell">Direct SU • Runs su 0 / su -c passive interface sniffer</string>
+    <string name="mode_active_badge">ACTIVE</string>
+    <string name="action_decode_hex">DECODE PB</string>
+    <string name="action_decode_pb_short">DECODE PB</string>
+
+    <string name="filter_all">ALL</string>
+    <string name="filter_major_login">MAJOR LOGIN</string>
+    <string name="filter_lobby">LOBBY</string>
+    <string name="filter_match">MATCH</string>
+    <string name="filter_movement">MOVEMENT</string>
+    <string name="filter_guest_gen">GUEST GEN</string>
+
+    <string name="proto_all">ALL PROTO</string>
+    <string name="proto_http">HTTP</string>
+    <string name="proto_tcp">TCP</string>
+    <string name="proto_udp">UDP</string>
+
+    <string name="blueprint_title">LIVE BOT UPDATE MONITOR</string>
+    <string name="blueprint_tap_hint">MAJOR LOGIN PAGE</string>
+    <string name="blueprint_row1_format">VER: %1$s  •  UNITY: %2$s  •  REG: %3$s  •  DEV: %4$s</string>
+    <string name="blueprint_row2_format">ACC: %1$s (%2$s)  •  ONLINE: %3$s  •  MODE: %4$s (%5$s)  •  %6$s</string>
+
+    <string name="decoded_label">DECODED TEXT / DETAILS</string>
+    <string name="hex_label">FULL HEX CODE (BOT READY)</string>
+    <string name="action_copy_text">COPY TEXT</string>
+    <string name="action_copy_hex">COPY HEX</string>
+    <string name="toast_text_copied">Copied decoded text to clipboard.</string>
+    <string name="toast_hex_copied">Copied full hex code to clipboard.</string>
+
+    <string name="empty_title">Ready for Live Capture</string>
+    <string name="empty_subtitle">Tap START CAPTURE, pick Free Fire (or any target app), and Fire Jisan launches directly into the game with a floating live side monitor.</string>
+
+    <!-- Full MajorLogin Chapter Page -->
+    <string name="dialog_major_login_title">MajorLogin Full Chapter</string>
+    <string name="dialog_major_login_subtitle">Consolidated Version, Login Type, HTTP Endpoints &amp; Gateways</string>
+    <string name="action_open_session_files">SESSION FILES</string>
+    <string name="action_copy_all">COPY ALL</string>
+    <string name="major_login_tap_banner">TAP TO OPEN FULL MAJOR LOGIN CHAPTER PAGE</string>
+
+    <!-- DeCProtobuf Hex -> Protobuf JSON + JWT Decoder -->
+    <string name="dialog_dec_title">DeCProtobuf Hex Decoder</string>
+    <string name="dialog_dec_subtitle">BlackboxProtobuf JSON + Field 8 (JWT) Extractor</string>
+    <string name="hint_paste_hex">Paste raw or AES Free Fire hex (e.g. MajorLogin response, 0519, 0319, 1201, or Protobuf bytes)...</string>
+    <string name="action_paste">PASTE</string>
+    <string name="action_decode_now">DECODE HEX</string>
+    <string name="action_apply_major_login">SAVE TO MAJOR LOGIN</string>
+    <string name="action_copy_json">COPY JSON</string>
+    <string name="action_copy_jwt">COPY JWT</string>
+    <string name="dec_field8_label">FIELD 8 (JWT / TOKEN)</string>
+    <string name="dec_jwt_claims_label">DECODED JWT PAYLOAD</string>
+    <string name="toast_dec_empty">Paste valid hex bytes first.</string>
+    <string name="toast_dec_applied">Decoded Protobuf &amp; JWT saved into MajorLogin Chapter + 01_major_login.txt.</string>
+    <string name="toast_json_copied">Copied decoded Protobuf JSON to clipboard.</string>
+    <string name="toast_jwt_copied">Copied Field 8 JWT token to clipboard.</string>
+    <string name="toast_mode_switched">Switched capture engine to %s</string>
+
+    <!-- Target App Picker Sheet -->
+    <string name="dialog_picker_title">Select App to Capture</string>
+    <string name="dialog_picker_subtitle">Pick the game you want to capture. Fire Jisan will start scoped capture, show the floating live bubble, and open the game automatically.</string>
+    <string name="search_apps_hint">Search installed apps...</string>
+    <string name="picker_recommended">RECOMMENDED</string>
+    <string name="picker_smart_filter_name">Smart Game Filter (No Single App)</string>
+    <string name="picker_smart_filter_pkg">Captures all Free Fire / Bot-Core traffic without launching</string>
+    <string name="picker_no_apps">No matching apps found.</string>
+
+    <!-- Floating Overlay Permission Prompt -->
+    <string name="overlay_perm_title">Enable Floating Live Monitor?</string>
+    <string name="overlay_perm_message">Allow Fire Jisan to display a small red circle over Free Fire so you can tap it anytime inside the game to watch live captured packets.</string>
+    <string name="action_enable_overlay">ALLOW FLOATING BUBBLE</string>
+    <string name="action_skip_overlay">SKIP (NOTIFICATION ONLY)</string>
+
+    <!-- Floating Monitor Overlay -->
+    <string name="overlay_title">FIRE JISAN LIVE</string>
+    <string name="overlay_status_capturing">CAPTURING LIVE</string>
+    <string name="overlay_status_waiting">WAITING FOR GAME TRAFFIC...</string>
+    <string name="overlay_no_packets_yet">No Free Fire / Bot packets captured yet. Perform an action in-game (Login, Lobby Click, Squad, Match) and live decoded packets will appear here.</string>
+    <string name="overlay_minimize">HIDE</string>
+    <string name="overlay_open_studio">STUDIO</string>
+    <string name="overlay_stop_vpn">STOP</string>
+
+    <!-- Session Files Dialog -->
+    <string name="dialog_files_title">Session Files &amp; Bot Config</string>
+    <string name="dialog_files_empty">Start a capture session first to generate separate Free Fire protocol files.</string>
+    <string name="action_export_downloads">EXPORT TO DOWNLOADS</string>
+    <string name="action_copy">COPY</string>
+    <string name="action_back_list">FILES LIST</string>
+    <string name="action_close">CLOSE</string>
+
+    <string name="notification_channel_name">Fire Jisan VPN Capture</string>
+    <string name="notification_channel_desc">Persistent notification while local VPN packet capture is active.</string>
+    <string name="notification_text">Decoding Free Fire packets &amp; saving session files</string>
+
+    <string name="toast_vpn_denied">VPN permission is required to capture traffic.</string>
+    <string name="toast_ff_not_installed">Free Fire is not installed on this device. Choose an app from the picker or use Smart Game Filter.</string>
+    <string name="toast_ff_mode_restart">Bot scope updated. Restart capture if active to apply.</string>
+    <string name="toast_logs_cleared">Captured feed cleared (saved files preserved).</string>
+    <string name="toast_copied">Copied contents to clipboard.</string>
+    <string name="toast_packet_copied">Copied full decoded packet to clipboard.</string>
+    <string name="toast_export_success">Saved all session files to %s</string>
+    <string name="toast_export_failed">Failed to export session: %s</string>
+    <string name="cd_app_logo">Fire Jisan logo</string>
+</resources>

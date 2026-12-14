@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="surface_dark">#FF0A0A0A</color>
+    <color name="surface_card">#FF121212</color>
+    <color name="surface_decoded">#FF070707</color>
+    <color name="surface_elevated">#FF1A1A1A</color>
+    <color name="border_subtle">#FF2A1414</color>
+
+    <color name="accent_red">#FFE53935</color>
+    <color name="accent_bright_red">#FFFF1744</color>
+    <color name="accent_dark_red">#FFB71C1C</color>
+    <color name="tag_other_bg">#FF2B1010</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+</resources>
